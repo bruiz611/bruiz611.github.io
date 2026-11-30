@@ -10,11 +10,11 @@ link.addEventListener("click", function(e) {
   }, 1500);
 });
 
-const startDate = new Date("2025-11-17T06:30:00");
+const startDate = new Date("2026-12-07T06:30:00");
 
 function updateCounter() {
   const now = new Date();
-  const difference = now - startDate;
+  const difference = startDate - now;
   const days = Math.floor(difference / (1000 * 60 * 60 * 24));
   const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
   const minutes = Math.floor(difference % (1000 * 60 * 60) / (1000 * 60));
