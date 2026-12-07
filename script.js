@@ -10,6 +10,7 @@ link.addEventListener("click", function(e) {
   }, 1500);
 });
 
+/*
 const startDate = new Date("2026-12-07T06:30:00");
 
 function updateCounter() {
@@ -25,3 +26,4 @@ function updateCounter() {
 
 updateCounter();
 setInterval(updateCounter, 1000);
+*/
